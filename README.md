@@ -1,0 +1,2 @@
+# YekClaude
+guvenli-okul
